@@ -4,7 +4,7 @@ export class Brinquedo extends Produto {
     
     private _faixaEtaria: number;
 
-    constructor(nomeProduto: string, tipoProduto: string, idProduto:number, preco: number, marca: string, faixaEtaria: number){
+    constructor(nomeProduto: string, tipoProduto: number, idProduto:number, preco: number, marca: string, faixaEtaria: number){
         super(nomeProduto,tipoProduto,idProduto,preco,marca);
         this._faixaEtaria = faixaEtaria
     }
@@ -18,6 +18,6 @@ export class Brinquedo extends Produto {
     }
 
      public visualizar(): void {
-        console.log(`\nO seu ${this.getNomeProduto}, da marca ${this.getMarca}, e faixa etaria ${this._faixaEtaria} e custa (R$) ${this.getPreco}`)
+        console.log(`\nO(A) ${this.getNomeProduto}, da marca ${this.getMarca}, e faixa etaria ${this._faixaEtaria} anos e custa (R$) ${this.getPreco}`)
     }
 }

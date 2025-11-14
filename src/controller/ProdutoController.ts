@@ -4,7 +4,7 @@ import { ProdutoNaoEncontradoException } from "../Exception/ProdutoNaoEncontrado
 
 export class ProdutoController implements ProdutoRepository{
     
-    private _listaProdutos: Array<Produto> = new Array<Produto>()
+    private _listaProdutos: Produto[] = [];
     numero:number = 0
 
     listarTodosProdutos(): void {

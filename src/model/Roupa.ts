@@ -4,7 +4,7 @@ export class Roupa extends Produto{
     
     private _tamanho: string;
 
-    constructor(nomeProduto: string, tipoProduto: string, idProduto: number, preco: number, marca: string, tamanho: string){
+    constructor(nomeProduto: string, tipoProduto: number, idProduto: number, preco: number, marca: string, tamanho: string){
         super(nomeProduto,tipoProduto,idProduto,preco,marca)
         this._tamanho = tamanho
     }
@@ -18,6 +18,6 @@ export class Roupa extends Produto{
     }
 
     public visualizar(): void {
-        console.log(`\nA ${this.getNomeProduto} é do tamanho ${this._tamanho}, da marca ${this.getMarca} e custa (R$): ${this.getPreco} `);
+        console.log(`\nO(A) ${this.getNomeProduto} é do tamanho ${this._tamanho}, da marca ${this.getMarca} e custa (R$): ${this.getPreco} `);
     }
 }

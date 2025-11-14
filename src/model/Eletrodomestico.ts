@@ -4,7 +4,7 @@ export class Eletrodomestico extends Produto{
 
     private _voltagem: number;
 
-    constructor(nomeProduto: string, tipoProduto: string, idProduto:number, preco: number, marca: string, voltagem: number){
+    constructor(nomeProduto: string, tipoProduto: number, idProduto:number, preco: number, marca: string, voltagem: number){
         super(nomeProduto,tipoProduto,idProduto,preco,marca);
         this._voltagem = voltagem
     }
@@ -18,6 +18,6 @@ export class Eletrodomestico extends Produto{
     }
 
     public visualizar(): void {
-        console.log(`\nO seu ${this.getNomeProduto} com voltagem${this._voltagem}, da marca ${this.getMarca} e custa (R$): ${this.getPreco} `);
+        console.log(`\nO(A) ${this.getNomeProduto} com voltagem ${this._voltagem}, da marca ${this.getMarca} e custa (R$): ${this.getPreco} `);
     }
 }
