@@ -1,0 +1,23 @@
+import { Produto } from "./Produto";
+
+export class Roupa extends Produto{
+    
+    private _tamanho: string;
+
+    constructor(nomeProduto: string, tipoProduto: string, preco: number, marca: string, tamanho: string){
+        super(nomeProduto,tipoProduto,preco,marca)
+        this._tamanho = tamanho
+    }
+
+    public get getTamanho(): string{
+        return this._tamanho
+    }
+
+    public set setTamanho(tamanho: string) {
+        this._tamanho = tamanho
+    }
+
+    public visualizar(): void {
+        console.log(`\nA ${this.getNomeProduto} é do tamanho ${this._tamanho}, da marca ${this.getMarca} e custa (R$): ${this.getPreco} `);
+    }
+}
