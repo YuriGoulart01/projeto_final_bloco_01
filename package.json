@@ -1,17 +1,1 @@
-{
-  "dependencies": {
-    "readline-sync": "^1.4.10"
-  },
-  "name": "projeto_final_bloco_01",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "devDependencies": {},
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs"
-}
+{"types":"module","dependencies":{"@types/node":"^24.10.1","readline-sync":"^1.4.10"},"name":"projeto_final_bloco_01","version":"1.0.0","description":"","main":"index.js","scripts":{"test":"echo \"Error: no test specified\" && exit 1"},"keywords":[],"author":"","license":"ISC","type":"commonjs","devDependencies":{"@types/readline-sync":"^1.4.8"}}
