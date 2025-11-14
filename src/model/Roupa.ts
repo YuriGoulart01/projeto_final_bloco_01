@@ -4,8 +4,8 @@ export class Roupa extends Produto{
     
     private _tamanho: string;
 
-    constructor(nomeProduto: string, tipoProduto: string, preco: number, marca: string, tamanho: string){
-        super(nomeProduto,tipoProduto,preco,marca)
+    constructor(nomeProduto: string, tipoProduto: string, idProduto: number, preco: number, marca: string, tamanho: string){
+        super(nomeProduto,tipoProduto,idProduto,preco,marca)
         this._tamanho = tamanho
     }
 

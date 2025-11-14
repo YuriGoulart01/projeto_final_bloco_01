@@ -4,8 +4,8 @@ export class Brinquedo extends Produto {
     
     private _faixaEtaria: number;
 
-    constructor(nomeProduto: string, tipoProduto: string, preco: number, marca: string, faixaEtaria: number){
-        super(nomeProduto,tipoProduto,preco,marca);
+    constructor(nomeProduto: string, tipoProduto: string, idProduto:number, preco: number, marca: string, faixaEtaria: number){
+        super(nomeProduto,tipoProduto,idProduto,preco,marca);
         this._faixaEtaria = faixaEtaria
     }
 

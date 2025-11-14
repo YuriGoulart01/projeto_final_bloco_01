@@ -2,12 +2,14 @@ export abstract class Produto {
     
     private _nomeProduto: string
     private _tipoProduto: string
+    private _idProduto: number
     private _preco: number
     private _marca: string
 
-    constructor(nomeProduto: string, tipoProduto: string, preco: number, marca: string){
+    constructor(nomeProduto: string, tipoProduto: string, idProduto:number, preco: number, marca: string){
         this._nomeProduto = nomeProduto
         this._tipoProduto = tipoProduto
+        this._idProduto = idProduto
         this._preco = preco
         this._marca = marca
     }
@@ -26,6 +28,14 @@ export abstract class Produto {
 
     public set setTipoProduto(tipoProduto:string) {
         this._tipoProduto = tipoProduto
+    }
+
+    public get getIdProduto(): number {
+        return this._idProduto
+    }
+
+    public set setIdProduto(idProduto: number) {
+        this._idProduto = idProduto
     }
 
     public get getPreco(): number {

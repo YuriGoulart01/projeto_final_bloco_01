@@ -4,8 +4,8 @@ export class Eletrodomestico extends Produto{
 
     private _voltagem: number;
 
-    constructor(nomeProduto: string, tipoProduto: string, preco: number, marca: string, voltagem: number){
-        super(nomeProduto,tipoProduto,preco,marca);
+    constructor(nomeProduto: string, tipoProduto: string, idProduto:number, preco: number, marca: string, voltagem: number){
+        super(nomeProduto,tipoProduto,idProduto,preco,marca);
         this._voltagem = voltagem
     }
 
